@@ -1,0 +1,32 @@
+﻿@model IEnumerable<EmployeeDirectorySystem.Models.Department>
+
+@{
+    ViewBag.Title = "Departments";
+}
+
+<h2>Departments</h2>
+
+<p>
+    @Html.ActionLink("Add Department", "Create", "Department", new { @class = "btn btn-primary" })
+</p>
+
+<table class="table table-bordered table-striped" border="1">
+    <tr>
+        <th>Department ID</th>
+        <th>Department Name</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.DepartmentId</td>
+            <td>@item.DepartmentName</td>
+            <td>
+                @Html.ActionLink("Edit", "Edit", new { id = item.DepartmentId }, new { @class = "btn btn-warning btn-sm" })
+                |
+                @Html.ActionLink("Delete", "Delete", new { id = item.DepartmentId }, new { @class = "btn btn-danger btn-sm" })
+            </td>
+        </tr>
+    }
+</table>

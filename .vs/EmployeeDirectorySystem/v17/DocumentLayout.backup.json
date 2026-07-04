@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\employee\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\employee\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\employee\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\department\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\employeedirectorysystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\employeedirectorysystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\department\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|c:\\users\\shahy\\desktop\\employeedirectorysystem\\employeedirectorysystem\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\views\\department\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\employeedirectorysystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDBDE5D1-5564-4FC8-ADFC-B7C1C716B9CB}|EmployeeDirectorySystem\\EmployeeDirectorySystem.csproj|solutionrelative:employeedirectorysystem\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:21:53.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Employee\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Delete.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Employee\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:56:56.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Employee\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Edit.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Employee\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T14:56:18.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Create.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Employee\\Create.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Create.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Employee\\Create.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAowBMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:21:33.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAABgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:21:14.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAADoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:43:14.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Department\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Delete.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Department\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:47:55.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Department\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Edit.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Department\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:46:01.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Create.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Department\\Create.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Create.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Department\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:35:51.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Views\\Department\\Index.cshtml",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-27T12:35:30.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Controllers\\DepartmentController.cs",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAEwDcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:35:37.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:28:17.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeDirectorySystem\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\shahy\\Desktop\\EmployeeDirectorySystem\\EmployeeDirectorySystem\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeeDirectorySystem\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-27T09:28:01.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

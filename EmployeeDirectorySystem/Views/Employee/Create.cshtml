@@ -1,0 +1,32 @@
+﻿@model EmployeeDirectorySystem.Models.Employee
+
+<h2>Add Employee</h2>
+
+@using (Html.BeginForm())
+{
+    <p>Full Name</p>
+    @Html.TextBoxFor(m => m.FullName)
+
+    <p>Email</p>
+    @Html.TextBoxFor(m => m.Email)
+
+    <p>Phone</p>
+    @Html.TextBoxFor(m => m.Phone)
+
+    <p>Designation</p>
+    @Html.TextBoxFor(m => m.Designation)
+
+    <p>Department</p>
+    @Html.DropDownListFor(
+        m => m.DepartmentId,
+        ViewBag.DepartmentId as SelectList,
+        "-- Select Department --"
+    )
+
+    <br />
+    <br />
+
+    <button type="submit">
+        Save
+    </button>
+}

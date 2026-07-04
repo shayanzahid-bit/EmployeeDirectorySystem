@@ -1,0 +1,65 @@
+﻿@model IEnumerable<EmployeeDirectorySystem.Models.Employee>
+
+<h2>Employee Directory</h2>
+
+<form method="get">
+    <input type="text"
+           name="search"
+           placeholder="Search Employee" />
+
+    <button type="submit">Search</button>
+</form>
+
+<br />
+
+<a href="/Employee/Create">
+    Add Employee
+</a>
+
+<table border="1">
+    <tr>
+        <th>FullName</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Designation</th>
+        <th>Department</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.FullName</td>
+            <td>@item.Email</td>
+            <td>@item.Phone</td>
+            <td>@item.Designation</td>
+            <td>@item.Department.DepartmentId</td>
+
+            <td>
+                <a href="/Employee/Details/@item.EmployeeId">
+                    Profile
+                </a> |
+
+                <a href="/Employee/Edit/@item.EmployeeId">
+                    Edit
+                </a> |
+
+                <a href="/Employee/Delete/@item.EmployeeId">
+                    Delete
+                </a>
+            </td>
+        </tr>
+    }
+</table>
+
+<br />
+
+<a href="?page=@(ViewBag.Page - 1)">
+    Previous
+</a>
+
+|
+
+<a href="?page=@(ViewBag.Page + 1)">
+    Next
+</a>

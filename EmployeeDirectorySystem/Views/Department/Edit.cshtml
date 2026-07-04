@@ -1,0 +1,26 @@
+﻿@model EmployeeDirectorySystem.Models.Department
+
+@{
+    ViewBag.Title = "Edit Department";
+}
+
+<h2>Edit Department</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.HiddenFor(m => m.DepartmentId)
+
+    <div>
+        <label>Department Name</label>
+        @Html.TextBoxFor(m => m.DepartmentName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.DepartmentName)
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-primary">
+        Update
+    </button>
+
+    @Html.ActionLink("Back", "Index", null, new { @class = "btn btn-secondary" })
+}

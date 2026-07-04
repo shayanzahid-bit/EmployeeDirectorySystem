@@ -1,0 +1,26 @@
+﻿@model EmployeeDirectorySystem.Models.Department
+
+@{
+    ViewBag.Title = "Add Department";
+}
+
+<h2>Add Department</h2>
+
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken()
+
+    <div>
+        <label>Department Name</label>
+        @Html.TextBoxFor(m => m.DepartmentName, new { @class = "form-control" })
+        @Html.ValidationMessageFor(m => m.DepartmentName)
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-success">
+        Save
+    </button>
+
+    @Html.ActionLink("Back", "Index", null, new { @class = "btn btn-secondary" })
+}
